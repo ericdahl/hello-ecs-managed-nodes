@@ -56,7 +56,7 @@ resource "aws_ecs_capacity_provider" "example" {
         }
 
         instance_generations = ["current"]
-        cpu_manufacturers    = ["intel", "amd"]
+        cpu_manufacturers    = ["intel", "amd", "amazon-web-services"]
       }
     }
   }
