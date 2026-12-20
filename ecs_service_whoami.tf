@@ -20,7 +20,7 @@ resource "aws_ecs_task_definition" "whoami" {
         logDriver = "awslogs"
         options = {
           "awslogs-group"         = aws_cloudwatch_log_group.whoami.name
-          "awslogs-region"        = data.aws_region.current.id
+          "awslogs-region"        = data.aws_region.current.region
           "awslogs-stream-prefix" = "whoami"
         }
       }
